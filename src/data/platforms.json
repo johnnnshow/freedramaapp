@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "name": "Netflix",
+    "category": "Movie Streaming",
+    "description": "Watch blockbuster movies and exclusive originals.",
+    "logo": "/logos/netflix.png",
+    "banner": "/banners/netflix.jpg",
+    "apk": "/apk/app.apk",
+    "website": "https://www.netflix.com",
+    "featured": ["Stranger Things", "Adolescence", "Wednesday"]
+  },
+  {
+    "id": 2,
+    "name": "Amazon Prime Video",
+    "category": "Movie Streaming",
+    "description": "Stream movies, shows, and exclusive Amazon Originals.",
+    "logo": "/logos/amazon-prime-video.png",
+    "banner": "/banners/amazon-prime-video.jpg",
+    "apk": "/apk/app.apk",
+    "website": "https://www.primevideo.com",
+    "featured": ["The Boys", "The Lord of the Rings", "Fallout"]
+  },
+  {
+    "id": 3,
+    "name": "Reels Saga",
+    "category": "Reels",
+    "description": "Endless short reels and viral video entertainment.",
+    "logo": "/logos/reels-saga.png",
+    "banner": "/banners/reels-saga.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["Collector Aaya Badla Lene", "Sayya Superstar", "Pyar Ke Teen Vaar"]
+  },
+  {
+    "id": 4,
+    "name": "Kuku TV",
+    "category": "Short Drama",
+    "description": "Bite-sized short dramas and original web series.",
+    "logo": "/logos/kuku-tv.png",
+    "banner": "/banners/kuku-tv.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["Ab Khel Badlega", "Billionaire delivery Boy", "Love Beyond Rebirth"]
+  },
+  {
+    "id": 5,
+    "name": "StoryMax",
+    "category": "Audio Stories",
+    "description": "Immersive audio stories and narrated dramas.",
+    "logo": "/logos/storymax.png",
+    "banner": "/banners/storymax.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["Story 1", "Story 2", "Story 3"]
+  },
+  {
+    "id": 6,
+    "name": "MX Player",
+    "category": "Entertainment",
+    "description": "Free movies, shows, and live TV streaming.",
+    "logo": "/logos/mx-player.png",
+    "banner": "/banners/mx-player.jpg",
+    "apk": "/apk/app.apk",
+    "website": "https://www.mxplayer.in",
+    "featured": ["Ek Badnaam Aashram", "Samantar", "Jamnapaar"]
+  },
+  {
+    "id": 7,
+    "name": "Pikashow",
+    "category": "Entertainment",
+    "description": "Free live TV, movies, and web series streaming.",
+    "logo": "/logos/pikashow.png",
+    "banner": "/banners/pikashow.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["Live TV", "Movies", "Web Series"]
+  },
+  {
+    "id": 8,
+    "name": "Pocket FM",
+    "category": "Audio Stories",
+    "description": "Audio shows, stories, and podcasts on the go.",
+    "logo": "/logos/pocket-fm.png",
+    "banner": "/banners/pocket-fm.jpg",
+    "apk": "/apk/app.apk",
+    "website": "https://www.pocketfm.com",
+    "featured": ["Shadow Slave", "Solo Leveling", "The Primer Hunter"]
+  },
+  {
+    "id": 9,
+    "name": "NetShort",
+    "category": "Short Drama",
+    "description": "Short-form dramas and quick entertainment.",
+    "logo": "/logos/netshort.png",
+    "banner": "/banners/netshort.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["One Move God Mode", "Claimed By The GodFather", "Surrounded By Wolves"]
+  },
+  {
+    "id": 10,
+    "name": "Story TV",
+    "category": "Audio Stories",
+    "description": "Narrated stories and audio dramas for every mood.",
+    "logo": "/logos/story-tv.png",
+    "banner": "/banners/story-tv.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["Hacker King", "This Marriage Will Fail Anyway", "Don't Touch My Wife"]
+  },
+  {
+    "id": 11,
+    "name": "QuickTV",
+    "category": "Short Drama",
+    "description": "Fast-paced short dramas and mini web series.",
+    "logo": "/logos/quicktv.png",
+    "banner": "/banners/quicktv.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["Married At First Sight", "The Biilionaire's Accidental Bride", "Alpha King's Rejected Mate"]
+  },
+  {
+    "id": 12,
+    "name": "DramaBox",
+    "category": "Short Drama",
+    "description": "Premium short dramas and exclusive mini-series.",
+    "logo": "/logos/dramabox.png",
+    "banner": "/banners/dramabox.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["The Double", "Spoiled By My Billionair Baby Daddy", "Chassing My Rejected Wife"]
+  },
+  {
+    "id": 13,
+    "name": "GoodShort",
+    "category": "Reels",
+    "description": "Quality short videos and curated reels.",
+    "logo": "/logos/goodshort.png",
+    "banner": "/banners/goodshort.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["Don't Challenge The Lady Billionair ", "A Mistaken Surrogate For The Ruthless Billionair ", "Hidden Love"]
+  },
+  {
+    "id": 14,
+    "name": "Mojj",
+    "category": "Reels",
+    "description": "Indian short videos and regional reels entertainment.",
+    "logo": "/logos/mojj.png",
+    "banner": "/banners/mojj.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["The CEO's Unexpected Baby", "The Hidden Heiress", "Love Beyond The Contract"]
+  },
+  {
+    "id": 15,
+    "name": "DashReels",
+    "category": "Reels",
+    "description": "Quick reels and short viral video content.",
+    "logo": "/logos/dashreels.png",
+    "banner": "/banners/dashreels.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["Fakir Ka Taaj", "The Bedmate Game ", "CEO's Secret Bride"]
+  },
+  {
+    "id": 16,
+    "name": "ReelShort",
+    "category": "Short Drama",
+    "description": "Short reels turned into mini drama episodes.",
+    "logo": "/logos/reelshort.png",
+    "banner": "/banners/reelshort.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["Bound By Honor", "The Double Life Of My Billionaire Husband", "Downton Abbey"]
+  },
+  {
+    "id": 17,
+    "name": "Hoichoi",
+    "category": "Regional",
+    "description": "Premium Bengali movies, shows, and originals.",
+    "logo": "/logos/hoichoi.png",
+    "banner": "/banners/hoichoi.jpg",
+    "apk": "/apk/app.apk",
+    "website": "https://www.hoichoi.tv",
+    "featured": ["Eken Babu", "Karagar", "Idubala Bhaater Hotel"]
+  },
+  {
+    "id": 18,
+    "name": "AnyReel",
+    "category": "Reels",
+    "description": "Diverse reels and short-form video entertainment.",
+    "logo": "/logos/anyreel.png",
+    "banner": "/banners/anyreel.jpg",
+    "apk": "/apk/app.apk",
+    "website": "#",
+    "featured": ["Turn The Mafia's Virgin Wife On", "I Slept With My Three Werewolf Stepsons", "The Undercover Lady Boss"]
+  }
+]
