@@ -88,7 +88,7 @@ export default function Footer() {
 
         <div className="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-gray-600">
-            © {new Date().getFullYear()} StreamVerse. All rights reserved.
+            © {new Date().getFullYear()} FreeDramaApp. All rights reserved.
           </p>
           <p className="text-sm text-gray-600 flex items-center gap-1.5">
             Made with <Heart className="w-4 h-4 text-brand-primary fill-brand-primary" /> for streamers

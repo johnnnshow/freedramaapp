@@ -165,7 +165,7 @@ export default function PlatformDetails() {
               className="flex items-center gap-2"
             >
               <Download className="w-5 h-5" />
-              <span>Download APK {APK_CONFIG.version && `v${APK_CONFIG.version}`}</span>
+              <span>Download App </span>
             </motion.div>
           )}
 

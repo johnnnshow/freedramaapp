@@ -4,16 +4,16 @@ import { ChevronDown } from 'lucide-react';
 
 const faqs = [
   {
-    q: 'What is StreamVerse?',
-    a: 'StreamVerse is a hub that brings together multiple streaming platforms — movies, web series, short dramas, reels, and audio stories — into one convenient place so you can discover and explore them easily.',
+    q: 'What is FreeDramaApp?',
+    a: 'FreeDramaApp is a hub that brings together multiple streaming platforms — movies, web series, short dramas, reels, and audio stories — into one convenient place so you can discover and explore them easily.',
   },
   {
     q: 'How do I download an app?',
     a: 'Visit the platform details page and click the "Download APK" button. The download link is stored in our data file and can be updated at any time.',
   },
   {
-    q: 'Is StreamVerse free to use?',
-    a: 'Yes, StreamVerse is completely free to browse. Individual platforms may have their own subscription plans — check each platform page for details.',
+    q: 'Is FreeDramaApp free to use?',
+    a: 'Yes, FreeDramaApp is completely free to browse. Individual platforms may have their own subscription plans — check each platform page for details.',
   },
   {
     q: 'Which devices are supported?',
@@ -40,7 +40,7 @@ export default function FAQ() {
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold font-display mb-3">
             Frequently Asked Questions
           </h2>
-          <p className="text-gray-500">Everything you need to know about StreamVerse</p>
+          <p className="text-gray-500">Everything you need to know about FreeDramaApp</p>
         </motion.div>
 
         <div className="space-y-3">

@@ -76,7 +76,7 @@ export default function Navbar({ onSearch }) {
               <Play className="w-5 h-5 text-white fill-white" />
             </motion.div>
             <span className="text-xl font-bold font-display tracking-tight">
-              Stream<span className="gradient-text">Verse</span>
+              <span className="gradient-text">FreeDramaApp</span>
             </span>
           </Link>
 

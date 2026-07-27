@@ -21,7 +21,7 @@ const values = [
   },
   {
     icon: Heart,
-    title: 'Why StreamVerse',
+    title: 'Why FreeDramaApp',
     desc: 'A clean, ad-light, mobile-first experience designed for real users — not a cluttered directory of links.',
   },
 ];
@@ -39,10 +39,10 @@ export default function About() {
             About Us
           </span>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold font-display mt-2 mb-4">
-            The Story Behind <span className="gradient-text">StreamVerse</span>
+            The Story Behind <span className="gradient-text">FreeDramaApp</span>
           </h1>
           <p className="text-gray-400 text-lg leading-relaxed max-w-2xl mx-auto">
-            StreamVerse was built to solve one simple problem: there are too many streaming platforms
+            FreeDramaApp was built to solve one simple problem: there are too many streaming platforms
             and no single place to discover them all. We bring movies, web series, short dramas, reels,
             and audio stories together under one premium, easy-to-use hub.
           </p>

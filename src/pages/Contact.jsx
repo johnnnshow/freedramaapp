@@ -16,7 +16,7 @@ export default function Contact() {
   };
 
   const contactInfo = [
-    { icon: Mail, label: 'Email', value: 'hello@streamverse.app' },
+    { icon: Mail, label: 'Email', value: 'hello@FreeDramaApp.app' },
     { icon: MapPin, label: 'Location', value: 'Available worldwide' },
     { icon: Clock, label: 'Response Time', value: 'Within 24 hours' },
   ];
